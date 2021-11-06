@@ -1,9 +1,5 @@
 Welcome to group 301 programming mini-project wiki!
 
-
-		    JEOPARTY - Client
-________________________________________________________
-
 - Game description:
 
 	Jeoparty is a game based on the famous quiz-game jeopardy in which players compete for points
